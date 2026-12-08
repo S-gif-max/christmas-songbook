@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Songbook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated background -->
+    <div class="night-scene" aria-hidden="true">
+        <div class="moon"></div>
+
+        <div class="star star-1">✦</div>
+        <div class="star star-2">✧</div>
+        <div class="star star-3">✦</div>
+        <div class="star star-4">·</div>
+        <div class="star star-5">✧</div>
+        <div class="star star-6">·</div>
+
+        <!-- Santa and sleigh -->
+        <div class="santa-flight">
+            <svg viewBox="0 0 300 115" class="santa-svg">
+                <g fill="none" stroke="#d9bd7a" stroke-width="2">
+                    <path d="M20 48 Q45 25 70 45" stroke-dasharray="3 6"/>
+                </g>
+
+                <!-- Reindeer -->
+                <g fill="#b58b56" stroke="#b58b56" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M25 43 L45 38 L58 42 L70 36 L78 40
+                             L70 48 L52 49 L43 60 L39 59 L44 48
+                             L30 50 L25 59 L21 58 L24 48 Z"/>
+                    <path d="M61 39 L57 24 M57 24 L50 19
+                             M57 24 L65 18 M68 38 L75 25
+                             M75 25 L82 21" fill="none"/>
+                </g>
+
+                <!-- Sleigh -->
+                <path d="M112 56 Q145 43 190 55 L210 68
+                         Q195 82 145 77 L122 69 Z"
+                      fill="#9e2633" stroke="#d8b66c" stroke-width="3"/>
+                <path d="M119 78 Q160 93 205 77 Q216 73 222 81"
+                      fill="none" stroke="#d8b66c" stroke-width="3"
+                      stroke-linecap="round"/>
+
+                <!-- Santa -->
+                <circle cx="153" cy="39" r="12" fill="#e9c4a3"/>
+                <path d="M141 36 Q148 12 171 29 L165 36 Z" fill="#b72d3a"/>
+                <circle cx="169" cy="29" r="5" fill="#f7eee0"/>
+                <path d="M145 49 Q157 44 169 51 L177 66 L145 66 Z"
+                      fill="#b72d3a"/>
+                <path d="M146 51 Q159 59 171 51"
+                      fill="none" stroke="#f7eee0" stroke-width="5"/>
+                <path d="M153 65 L150 76 M169 65 L173 76"
+                      stroke="#f7eee0" stroke-width="5"
+                      stroke-linecap="round"/>
+                <path d="M145 45 Q153 52 165 46"
+                      fill="none" stroke="#fff" stroke-width="5"/>
+            </svg>
+        </div>
+
+        <!-- Christmas tree -->
+        <svg class="scene-tree" viewBox="0 0 200 320">
+            <path d="M100 12 L82 48 L91 48 L62 94 L77 94
+                     L43 142 L64 142 L25 198 L175 198
+                     L136 142 L157 142 L123 94 L138 94
+                     L109 48 L118 48 Z" fill="#123d35"/>
+            <rect x="88" y="198" width="24" height="48" rx="3"
+                  fill="#67452e"/>
+            <path d="M100 0 L107 16 L124 17 L111 28
+                     L115 44 L100 35 L85 44 L89 28
+                     L76 17 L93 16 Z" fill="#e8c779"
+                  class="tree-top-star"/>
+
+            <g class="tree-bulbs">
+                <circle cx="100" cy="65" r="4"/>
+                <circle cx="78" cy="105" r="4"/>
+                <circle cx="119" cy="113" r="4"/>
+                <circle cx="60" cy="153" r="4"/>
+                <circle cx="98" cy="137" r="4"/>
+                <circle cx="139" cy="155" r="4"/>
+                <circle cx="78" cy="179" r="4"/>
+                <circle cx="119" cy="181" r="4"/>
+            </g>
+            <g fill="#d9b66c">
+                <circle cx="90" cy="91" r="4"/>
+                <circle cx="110" cy="99" r="4"/>
+                <circle cx="91" cy="163" r="4"/>
+                <circle cx="125" cy="143" r="4"/>
+                <circle cx="65" cy="130" r="4"/>
+            </g>
+        </svg>
+
+        <div class="distant-tree distant-tree-one"></div>
+        <div class="distant-tree distant-tree-two"></div>
+        <div class="snow-ground"></div>
+    </div>
+
+    <div id="snowLayer" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <p class="subtitle">THE MAGIC OF CHRISTMAS</p>
+        <h1>Christmas Songbook</h1>
+        <p class="description">Songs of joy, peace and celebration</p>
+    </header>
+
+    <!-- Song selection page -->
+    <main id="homePage">
+        <section class="library">
+            <p class="section-label">COLLEGE CHRISTMAS 2026</p>
+            <h2>Choose a Christmas Song</h2>
+            <p class="hint">Select a title to open its lyrics</p>
+            <div id="songList" class="song-list"></div>
+        </section>
+    </main>
+
+    <!-- Lyrics page -->
+    <main id="lyricsPage" hidden>
+        <section class="poster">
+
+            <div class="lights" aria-hidden="true">
+                <span class="wire"></span>
+                <span class="bulb pink"></span>
+                <span class="bulb gold"></span>
+                <span class="bulb red"></span>
+                <span class="bulb green"></span>
+                <span class="bulb pink"></span>
+                <span class="bulb gold"></span>
+                <span class="bulb red"></span>
+                <span class="bulb green"></span>
+            </div>
+
+            <svg class="pine pine-left" viewBox="0 0 220 150">
+                <path d="M-15 135 Q85 70 220 5"
+                      fill="none" stroke="#244b35" stroke-width="7"/>
+                <g stroke="#526d48" stroke-width="4" fill="none">
+                    <path d="M25 112 L5 68 M40 104 L20 53 M55 94 L40 39
+                    M70 84 L63 28 M85 76 L88 19 M100 67 L115 12
+                    M115 59 L145 10 M130 51 L175 12
+                    M145 43 L205 18 M160 34 L220 25"/>
+                    <path d="M25 112 L52 135 M50 98 L82 120
+                    M78 83 L108 105 M105 68 L140 87
+                    M132 52 L169 68 M160 34 L198 49"/>
+                </g>
+            </svg>
+
+            <svg class="pine pine-right" viewBox="0 0 220 150">
+                <path d="M235 135 Q135 70 0 5"
+                      fill="none" stroke="#244b35" stroke-width="7"/>
+                <g stroke="#526d48" stroke-width="4" fill="none">
+                    <path d="M195 112 L215 68 M180 104 L200 53
+                    M165 94 L180 39 M150 84 L157 28
+                    M135 76 L132 19 M120 67 L105 12
+                    M105 59 L75 10 M90 51 L45 12
+                    M75 43 L15 18 M60 34 L0 25"/>
+                    <path d="M195 112 L168 135 M170 98 L138 120
+                    M142 83 L112 105 M115 68 L80 87
+                    M88 52 L51 68 M60 34 L22 49"/>
+                </g>
+            </svg>
+
+            <div class="paper">
+                <div class="holly-icon">✳</div>
+                <p class="paper-label">CHRISTMAS CAROL</p>
+                <h2 id="selectedTitle"></h2>
+                <div class="small-divider">✦ ✦ ✦</div>
+                <div id="selectedLyrics"></div>
+                <div class="paper-bottom">✦ MERRY CHRISTMAS ✦</div>
+            </div>
+
+            <div class="poster-footer">
+                <span>Christmas Song Collection</span>
+                <span>Made with love</span>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button class="back-button" onclick="goHome()">← All Songs</button>
+            <button class="download-button" onclick="downloadPDF()">↓ Download PDF</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Made with love for Christmas</p>
+        <p>Christmas Songbook © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
