@@ -391,7 +391,7 @@ Badhti hui lehron pe, Tere kadmo ke nishaan`
 
     {
         id: 15,
-        title: "sthira parachu vadavu",
+        title: "o come all ye faithful ",
         lyrics: `O come all ye faithful joyful and triumphant
 Oh come ye, O come ye to Bethlehem!
 come and behold him, born the King of
