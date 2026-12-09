@@ -334,37 +334,6 @@ payaninchiri gnyanulu prabhu jaadaku`
 మనకు రక్షణంబు సిద్ధపరచెను (2) ||శ్రీ యేసుండు||`
     },
 
-   
-    {
-        id: 13,
-        title: "Chattan",
-        lyrics: `Verse 1:
-Bhawar ke beech me, Tu kehta hai tham Ja
-Tu meri taakat hai, Tu hi mera imaan (2)
-
-Chorus:
-Beete kal me Tu Saath mere tha
-Aaj bhi mere Saath hai khada
-Aane wale kal me bhi hoga
-
-Chorus:
-Uthte hue uffano mein, Tu hi meri Chattan
-Badhti hui lehron pe, Tere kadmo ke nishaan
-
-Verse 2:
-Bimariyon mein Tu kehta hai uth ja
-Yehova Raafa Tu hi meri shifa (2)
-
-Chorus:
-Beete kal me Tu Saath mere tha
-Aaj bhi mere Saath hai khada
-Aane wale kal me bhi hoga
-
-Chorus:
-Uthte hue uffano mein, Tu hi meri Chattan
-Badhti hui lehron pe, Tere kadmo ke nishaan`
-    },
-
     {
         id: 13,
         title: "Chattan",
