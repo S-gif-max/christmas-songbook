@@ -314,7 +314,7 @@ payaninchiri gnyanulu prabhu jaadaku`
 
     {
         id: 13,
-        title: "Bhawar Ke Beech Me",
+        title: "Chattan",
         lyrics: `Verse 1:
 Bhawar ke beech me, Tu kehta hai tham Ja
 Tu meri taakat hai, Tu hi mera imaan (2)
